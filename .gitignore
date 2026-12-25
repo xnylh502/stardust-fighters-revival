@@ -1,0 +1,31 @@
+# Large APK / release binaries (uploaded via GitHub Releases, NOT git tree)
+*.apk
+*.aab
+*.apks
+*.tar.gz
+*.zip
+*.mp4
+
+# Runtime player saves & caches
+server/saves/
+saves/
+*.save.json
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Local secrets & keys (never commit)
+*.key
+*.keystore
+*.jks
+*.pem
+.env
+.env.*

@@ -1,0 +1,53 @@
+CSV.tables.table_strategy_compose={
+[1]={1,'锋矢',3,{3,3,3,},{20002,},{100,},0.25,0,'我方武将上阵时技能CD减少1.5秒',{8402,},{{1,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'ccbResources/strategy_icon/Fengshi.png','ccbResources/strategy_word/fengshi.png',},
+[2]={2,'方圆',3,{12,12,12,},{20002,},{100,},0.25,0,'战斗中我方武将生命每8秒回复2%',{8404,},{{1,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'ccbResources/strategy_icon/Fangyuan.png','ccbResources/strategy_word/fangyuan.png',},
+[3]={3,'一字长蛇',4,{3,3,3,3,3,},{20002,},{200,},0.25,1,'战斗中我方武将所有技能等级+2，最终伤害值+10%',{8413,},{{1,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,'ccbResources/strategy_icon/Plus1.png','ccbResources/strategy_word/zhenfa_01.png',},
+[4]={4,'二龙出水',4,{12,12,12,12,12,},{20002,},{200,},0.25,1,'我方武将上阵时带有伤害吸收护盾，战斗中免伤值+10%',{8411,},{{1,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,'ccbResources/strategy_icon/Plus2.png','ccbResources/strategy_word/zhenfa_02.png',},
+[5]={5,'天地三才',4,{3,3,3,12,12,},{20002,},{200,},0.25,1,'我方后卫上阵时怒气增+40点，免伤时间+2秒',{8408,8409,},{{1,1,-1,},{1,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'ccbResources/strategy_icon/Plus3.png','ccbResources/strategy_word/zhenfa_03.png',},
+[6]={6,'四门兜底',4,{12,12,12,6,6,},{20002,},{200,},0.25,1,'敌方武将战斗中怒气获取速度降低20%，暴击值降低30%',{8419,8416,},{{2,1,-1,},{2,1,-1,},},0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'ccbResources/strategy_icon/Plus4.png','ccbResources/strategy_word/zhenfa_04.png',},
+}
+local tbl = CSV.tables.table_strategy_compose
+for k, v in pairs(tbl) do
+	local curTable=tbl[k]
+	local attriTbl={
+		compose_id=curTable[1],
+		compose_name=curTable[2],
+		quality=curTable[3],
+		compose_attri=curTable[4],
+		reward_goods=curTable[5],
+		reward_count=curTable[6],
+		compose_ratio=curTable[7],
+		is_show=curTable[8],
+		des=curTable[9],
+		skill_id=curTable[10],
+		skill_pos=curTable[11],
+		general_hp=curTable[12],
+		general_atk=curTable[13],
+		general_def=curTable[14],
+		atk_crit=curTable[15],
+		crit_extra=curTable[16],
+		dodge_rate=curTable[17],
+		hit_rate=curTable[18],
+		ignore_phyDef=curTable[19],
+		rage_reduce=curTable[20],
+		universal_resistance=curTable[21],
+		ignore_resistance=curTable[22],
+		float_resistance=curTable[23],
+		cd_speed=curTable[24],
+		support_consume=curTable[25],
+		general_atk_all=curTable[26],
+		general_def_all=curTable[27],
+		all_crit=curTable[28],
+		ignore_def_all=curTable[29],
+		skill_atk=curTable[30],
+		skill_def=curTable[31],
+		skill_crit=curTable[32],
+		crit_resistance=curTable[33],
+		final_extra=curTable[34],
+		final_reduce=curTable[35],
+		ignore_magicDef=curTable[36],
+		icon_path=curTable[37],
+		word_path=curTable[38],
+	}
+	setmetatable(tbl[k], {__index=attriTbl})
+end

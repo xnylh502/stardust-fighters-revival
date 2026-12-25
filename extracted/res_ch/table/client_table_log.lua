@@ -1,0 +1,50 @@
+CSV.tables.client_table_log={
+[1]={1,1,'加入公会',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>加入了公会。</text>','','','',},
+[2]={2,1,'离开公会',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>离开了公会。</text>','','','',},
+[3]={3,1,'踢出公会',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>被</text><color>r=28,g=135,b=244</color><text>%s</text><text>踢出了公会。</text>','','','',},
+[4]={4,1,'提拔副会长',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>提拔</text><color>r=28,g=135,b=244</color><text>%s</text><text>为副会长。</text>','','','',},
+[5]={5,1,'罢免副会长',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>罢免了</text><color>r=28,g=135,b=244</color><text>%s</text><text>副会长之职。</text>','','','',},
+[6]={6,1,'禅让会长',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>将会长之位禅让给了</text><color>r=28,g=135,b=244</color><text>%s</text><text>。</text>','','','',},
+[7]={7,1,'修改名称',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>将公会名修改为“</text><color>r=255,g=80,b=0</color><text>%s</text><text>”。</text>','','','',},
+[8]={8,1,'修改公会图标',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改了公会图标。</text>','','','',},
+[9]={9,1,'修改公会图标框',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改了公会图标框。</text>','','','',},
+[10]={10,1,'修改加入条件',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改公会类型为</text><color>r=255,g=80,b=0</color><text>%s</text><text>。</text>','','','',},
+[11]={11,1,'修改加入等级',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改了加入公会最小等级为：</text><color>r=255,g=80,b=0</color><text>%d</text><text>。</text>','','','',},
+[12]={12,1,'修改公告',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改了公会公告。</text>','','','',},
+[13]={13,1,'修改说明',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>修改了公会说明。</text>','','','',},
+[14]={14,1,'公会升级',1,'<text>公会升级到了</text><color>r=255,g=80,b=0</color><text>%d</text><text>级。</text>','','','',},
+[15]={15,1,'技能升级',1,'<text>公会技能</text><color>r=254,g=34,b=236</color><text>%s</text><text>升到了</text></text><color>r=255,g=80,b=0</color><text>%d</text><text>级。</text>','','','',},
+[16]={16,1,'技能重置',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>重置了公会技能点数。</text>','','','',},
+[17]={17,1,'发起弹劾',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>发起了弹劾。</text>','','','',},
+[18]={18,1,'驳回弹劾',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>驳回了弹劾。</text>','','','',},
+[19]={19,1,'弹劾成功',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>弹劾成功，取代</text><color>r=28,g=135,b=244</color><text>%s</text><text>成为了新一任会长。</text>','','','',},
+[20]={20,2,'BOSS杂物投喂',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>对公会BOSS进行了杂物投喂，使其增长了</text><color>r=255,g=80,b=0</color><text>%s</text><text>点成长值。</text>','','','',},
+[21]={21,2,'BOSS饲料投喂',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>对公会BOSS进行了饲料投喂，使其增长了</text><color>r=255,g=80,b=0</color><text>%s</text><text>点成长值。</text>','','','',},
+[22]={22,1,'BOSS蛋领养',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>领养了一枚</text><color>r=255,g=80,b=0</color><text>%s</text><text>蛋。</text>','','','',},
+[23]={23,1,'公会BOSS开启',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>开启了公会BOSS。</text>','','','',},
+[24]={24,1,'BOSS成功击杀',1,'公会BOSS击杀成功，庆功宴顺利开启。','','','',},
+[25]={25,1,'BOSS未能击杀',1,'公会BOSS未能击杀。','','','',},
+[26]={26,1,'公会宴会加菜',1,'<color>r=28,g=135,b=244</color><text>%s</text><text>在庆功宴中一掷千金，为大家加了一道菜。</text>','','','',},
+[27]={27,1,'被副会长弹劾',1,'<text>会长</text><color>r=28,g=135,b=244</color><text>%s</text><text>超过5天未登录游戏，自动禅让予副会长</text><color>r=28,g=135,b=244</color><text>%s</text><text>，原会长降为副会长。</text>','','','',},
+[28]={28,1,'被成员弹劾',1,'<text>会长</text><color>r=28,g=135,b=244</color><text>%s</text><text>超过5天未登录游戏，自动禅让予</text><color>r=28,g=135,b=244</color><text>%s</text><text>，原会长降为成员。</text>','','','',},
+[29]={29,3,'开启副本日志',1,'<text>%s</text><color>r=28,g=135,b=244</color><text>%s</text><text>开启了公会副本：</text><color>r=255,g=80,b=0</color><text>%s</text><text>。</text>','','','',},
+[30]={30,3,'副本击杀怪物日志',1,'<text>%s</text><color>r=28,g=135,b=244</color><text>%s</text><text>击杀了</text><color>r=241,g=34,b=0</color><text>%s</text><text>。</text>','','','',},
+[31]={31,3,'副本通关日志',1,'<text>公会副本：</text><color>r=255,g=80,b=0</color><text>%s</text><text>已顺利通关！</text>','','','',},
+[32]={32,3,'副本购买挑战次数',1,'<text>%s</text><color>r=28,g=135,b=244</color><text>%s</text><text>购买了一次挑战次数。</text>','','','',},
+[33]={33,4,'副本伤害日志',1,'<text>%s</text><color>r=28,g=135,b=244</color><text>%s</text><text>对</text><color>r=241,g=34,b=0</color><text>%s</text><text>造成了</text><color>r=255,g=80,b=0</color><text>%s%%</text><text>伤害。</text>','','','',},
+}
+local tbl = CSV.tables.client_table_log
+for k, v in pairs(tbl) do
+	local curTable=tbl[k]
+	local attriTbl={
+		id=curTable[1],
+		type=curTable[2],
+		type_des=curTable[3],
+		count=curTable[4],
+		des_0=curTable[5],
+		des_1=curTable[6],
+		des_2=curTable[7],
+		des_3=curTable[8],
+	}
+	setmetatable(tbl[k], {__index=attriTbl})
+end
